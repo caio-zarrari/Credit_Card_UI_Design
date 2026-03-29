@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   background-image: url('img/fundo.jpg');
+    min-height: 100vh;
+    background-color: rgb(35, 25, 46);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+
+
+.container {
+    border: 20px;
+    border-color: black;
+    background-image: url('../img/fundo.jpg');
+  background-size: cover;       /* Faz a imagem cobrir toda a div */
+  background-position: center;  /* Centraliza a imagem */
+  background-repeat: no-repeat; /* Evita repetição */
+    position: relative;
+    /*background-color: burlywood;*/
+    padding: 25px;
+    border-radius: 28px;
+    max-width: 480px;
+    width: 100%;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 1);
+   
+}
+
+.card-details
+{
+
+    
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+.logo{
+    
+}
+img {
+    width:100px;
+    height: 70px;
+}
+.Master_Card{
+    font-size: 30px;
+}
+.text {
+    font-size: 40px;
+}   
+
+header , .logo{
+    display: flex;
+    align-items: center;
+justify-content: space-between;
+
+}
+
+.valid_date {
+    display: flex;
+    margin-right: 100px;
+    
+}
+
+
+.container .card-details{
+    margin-top: 20px;
+font-size: 30px;
+    display: flex;
+     justify-content: espace-between;
+     align-items: flex-end;    
+}
+
+.chip{
+   
+    position: absolute;
+    display: flex;
+    left: 370px;
+}
+
+.valid_date2{
+    top: 4px;
+    position: relative;
+    left: 150px;
+
+}
+.valid_date{
+position: absolute;
+width: 200px;
+    top: 200px;
+    left: 390px;
+
+}
+h5 .number {
+    margin-top:4px;
+    font-size:18px;
+    letter-spacing: 1px;
+}
+
+h5 .name{
+    margin-top: 40px;
+
+
+}
+
+
